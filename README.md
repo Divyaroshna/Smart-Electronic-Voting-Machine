@@ -73,4 +73,7 @@ Divya Roshna RJ
 ## Circuit Diagram
 ![Circuit Diagram](Circuit_Diagram.png)
 
+## Wokwi Simulation
+[Click here to view and run the SecureVote Simulation](https://wokwi.com/projects/482471204703275009)
+
 **Domain:** Embedded Systems | IoT | Electronics and Communication Engineering
