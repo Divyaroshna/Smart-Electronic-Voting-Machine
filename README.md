@@ -58,8 +58,11 @@ SecureVote is an RFID-based smart electronic voting machine designed to provide 
 - Privacy-preserving ballot randomization
 - Secure wireless result transmission
 
-## Project Status
+## Project Simulation
 Prototype developed and tested using the Wokwi simulation platform.
+
+## Project Status 
+Prototype Completed
 
 ## Author
 Divya Roshna RJ
