@@ -64,4 +64,10 @@ Prototype developed and tested using the Wokwi simulation platform.
 ## Author
 Divya Roshna RJ
 
+## Block Diagram
+![Block Diagram](Block_Diagram.png)
+
+## Circuit Diagram
+![Circuit Diagram](Circuit_Diagram.png)
+
 **Domain:** Embedded Systems | IoT | Electronics and Communication Engineering
